@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لون الكلمة - Lawn al-Kalima</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header class="site-header">
+    <div class="logo-block">
+      <span class="logo-ar">لون الكلمة</span>
+      <span class="logo-divider">·</span>
+      <span class="logo-en">Lawn al-Kalima</span>
+    </div>
+    <p class="tagline">أعطِ كلماتك لونها — Give your words their colour</p>
+  </header>
+
+  <main class="main-layout">
+
+    <!-- Input panel -->
+    <section class="input-panel glass">
+      <label class="input-label" for="word-input">اكتب كلمة أو جملة</label>
+      <div class="input-row">
+        <input
+          id="word-input"
+          class="word-input"
+          type="text"
+          placeholder="e.g. حب · rage · serenity · fear…"
+          autocomplete="off"
+          spellcheck="false"
+          maxlength="120"
+        />
+      </div>
+      <div class="btn-row">
+        <button id="btn-generate" class="btn btn-primary">
+          <span class="btn-icon">◈</span> توليد · Generate
+        </button>
+        <button id="btn-random" class="btn btn-secondary">
+          <span class="btn-icon">⟳</span> عشوائي · Random
+        </button>
+      </div>
+    </section>
+
+    <!-- Canvas section -->
+    <section class="canvas-section">
+      <div class="mood-label-wrap">
+        <span class="mood-badge" id="mood-badge">—</span>
+      </div>
+      <div class="canvas-frame glass">
+        <canvas id="main-canvas"></canvas>
+        <div class="canvas-idle-hint" id="canvas-hint">
+          <span>✦</span>
+          <p>اكتب كلمة لترى لونها</p>
+          <p class="hint-en">Type a word to see its colour</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Palette section -->
+    <section class="palette-section glass" id="palette-section">
+      <h2 class="palette-heading">لوحة الألوان · Colour Palette</h2>
+      <div class="swatches" id="swatches">
+        <div class="swatch" id="swatch-0">
+          <div class="swatch-color" id="swatch-color-0"></div>
+          <span class="swatch-hex" id="swatch-hex-0">#——</span>
+        </div>
+        <div class="swatch" id="swatch-1">
+          <div class="swatch-color" id="swatch-color-1"></div>
+          <span class="swatch-hex" id="swatch-hex-1">#——</span>
+        </div>
+        <div class="swatch" id="swatch-2">
+          <div class="swatch-color" id="swatch-color-2"></div>
+          <span class="swatch-hex" id="swatch-hex-2">#——</span>
+        </div>
+      </div>
+      <div class="palette-actions">
+        <button id="btn-copy" class="btn btn-ghost" disabled>
+          <span class="btn-icon">⎘</span> نسخ · Copy Hex
+        </button>
+        <button id="btn-download" class="btn btn-ghost" disabled>
+          <span class="btn-icon">↓</span> تنزيل · Download PNG
+        </button>
+      </div>
+      <div class="copy-toast" id="copy-toast">✓ Copied to clipboard!</div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>لون الكلمة · Lawn al-Kalima · 2025</span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
